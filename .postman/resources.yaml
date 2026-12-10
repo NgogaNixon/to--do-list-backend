@@ -1,0 +1,11 @@
+# Use this workspace to collaborate
+workspace:
+  id: c82d5c3b-f9a8-4e47-8632-70e448d3ad8a
+
+localResources:
+  collections:
+    - ../to--do-list-midterm.postman_collection.json
+
+cloudResources:
+  collections:
+    ../postman/collections/to-do-list-midterm: 2f77e7e6-0e05-4fb2-8190-59b3c0e05c36

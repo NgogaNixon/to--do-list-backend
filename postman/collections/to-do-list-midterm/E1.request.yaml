@@ -1,0 +1,14 @@
+$kind: http-request
+url: ""
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "activity": "Testing",
+        "note": "Task is not DONE",
+        "hours": 1
+    }
+order: 21000

@@ -1,0 +1,12 @@
+$kind: http-request
+url: ""
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "name": "Backend"
+    }
+order: 4000

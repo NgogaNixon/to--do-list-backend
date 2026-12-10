@@ -1,0 +1,21 @@
+$kind: http-request
+url: ""
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "title": "Old task",
+        "dueDate": "2026-10-01",
+        "status": "TODO",
+        "priority": "LOW",
+        "project": {
+            "id": "3d636fb7-2ab7-4706-9531-5c86c6a0948b"
+        },
+        "member": {
+            "id": "63290755-5b74-42bb-8616-7899bed46f04"
+        }
+    }
+order: 17000
