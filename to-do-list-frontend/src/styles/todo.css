@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f1f5f4;
+  color: #1f2933;
+}
+
+/* top bar and menu */
+.topbar {
+  background: #134e4a;
+  color: white;
+  padding: 12px 28px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  margin: 0;
+  font-size: 22px;
+}
+
+.menu {
+  display: flex;
+  gap: 6px;
+}
+
+.menu a {
+  color: #ccfbf1;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.menu a:hover {
+  background: #0f766e;
+}
+
+.menu a.active {
+  background: #f59e0b;
+  color: #1f2933;
+  font-weight: 600;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+/* server messages */
+.notice {
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin: 12px 0;
+}
+
+.notice.good {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+.notice.bad {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+/* forms */
+.panel {
+  background: white;
+  border: 1px solid #d5dedc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.panel label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  padding: 7px 9px;
+  margin-top: 4px;
+  border: 1px solid #b6c4c1;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+/* buttons */
+button {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 5px;
+  background: #0f766e;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+button:hover {
+  background: #115e59;
+}
+
+button.light {
+  background: #e2e8e6;
+  color: #1f2933;
+}
+
+button.danger {
+  background: #b91c1c;
+}
+
+button.small {
+  padding: 4px 9px;
+  font-size: 13px;
+}
+
+/* tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border: 1px solid #d5dedc;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 9px 12px;
+  border-bottom: 1px solid #e3eae8;
+}
+
+th {
+  background: #e6f0ee;
+  font-size: 14px;
+}
+
+/* task status colours */
+.tag {
+  font-weight: 600;
+}
+
+.tag.TODO {
+  color: #ea580c;
+}
+
+.tag.IN_PROGRESS {
+  color: #2563eb;
+}
+
+.tag.DONE {
+  color: #16a34a;
+}
+
+.tag.DROPPED {
+  color: #dc2626;
+}
+
+/* small helpers */
+.toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 12px 0;
+  flex-wrap: wrap;
+}
+
+.toolbar input,
+.toolbar select {
+  width: auto;
+  margin-top: 0;
+}
+
+.muted {
+  color: #6b7a77;
+}
